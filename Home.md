@@ -10,10 +10,10 @@ PCE Community: 0x6A73A610707C113F34D8B82498b6868e5f7FAA74
 ```
 
 
-## Contracts for Testnet
+## Contracts for DEV
 
 ```
-chain: Polygon testnet(amoy)
-PCE: 0xb85364785568D49821E122E2e8701a3A967207D9
-PCE Community: 0x9b19a6e243249d680e4378254b0fe9c780eb17cf
+chain: Polygon mainnet
+PCE: 0x281C4F2a7c3dF3e15DD325FD9C7477B0c4a3F0FC
+PCE Community: 0x44Bbd400Cb0a39C80bF10256101CD588c891E272
 ```
